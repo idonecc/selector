@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build.js",
-    "check": "npm run build"
+    "check": "npm run build:ext",
+    "build:ext": "node scripts/build.js && node scripts/build-extension.js"
   }
 }

@@ -28,7 +28,7 @@
   const AI_ID = "data-ai-id";
   const VERSION = "0.4.1";
   // Cross-link targets for the settings-panel promo (bookmarklet ⇄ Pro extension).
-  const EXT_LANDING_URL = "https://selector-pro.org/";
+  const EXT_LANDING_URL = "https://github.com/idonecc/selector#selector-pro-extension";
   const BOOKMARKLET_URL = "https://idonecc.github.io/selector/";
   // Keep the bookmarklet's pause behavior and visible shortcut hint sourced
   // from one value so they cannot drift apart again.

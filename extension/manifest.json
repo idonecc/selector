@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Selector Pro (idonecc)",
+  "short_name": "Selector Pro",
+  "version": "0.5.0",
+  "description": "可视化选取网页元素，复制给 AI 的上下文；快捷键/工具栏/右键唤起，跨标签与跳转保持可用，整元素长截图自动保存。",
+  "permissions": ["scripting", "storage", "contextMenus", "downloads"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Selector：选择页面元素",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "toggle-selector": {
+      "suggested_key": { "default": "Alt+Shift+S", "mac": "Alt+Shift+S" },
+      "description": "打开 / 关闭 Selector"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <title>Selector Pro 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/icon-48.png" alt="" width="32" height="32">
+      <div>
+        <h1>Selector Pro</h1>
+        <p class="sub">设置保存在 Chrome 同步存储里，登录同一账号的浏览器会自动同步。</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>快捷键</h2>
+      <div class="row">
+        <div class="info"><span class="label">唤起 / 关闭</span><span class="desc">全局快捷键，由 Chrome 管理</span></div>
+        <div class="ctl"><kbd id="activation">未设置</kbd><button id="open-shortcuts" type="button">修改</button></div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">复制上下文</span><span class="desc">复制已选元素和页面上下文</span></div>
+        <div class="ctl"><button class="record" data-key="shortcutCopyContext" type="button"></button></div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">截图 + 上下文</span><span class="desc">截整个元素，复制图片和上下文并保存 PNG</span></div>
+        <div class="ctl"><button class="record" data-key="shortcutScreenshotContext" type="button"></button></div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">Markdown</span><span class="desc">把选中内容复制成 Markdown</span></div>
+        <div class="ctl"><button class="record" data-key="shortcutMarkdown" type="button"></button></div>
+      </div>
+      <p class="hint" id="record-hint">点击按钮后按下新的组合键；Delete 清除，Esc 取消。</p>
+    </section>
+
+    <section>
+      <h2>截图</h2>
+      <div class="row">
+        <div class="info"><span class="label">截图范围</span><span class="desc">整个元素会自动滚动拼接，不弹共享窗口</span></div>
+        <div class="ctl">
+          <select data-key="screenshotScope">
+            <option value="fullElement">整个元素</option>
+            <option value="viewport">可见部分</option>
+            <option value="fullPage">整页</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">自动保存 PNG</span><span class="desc">存到「下载/Selector」，复制内容里附上真实文件路径</span></div>
+        <div class="ctl"><input type="checkbox" data-key="autoSaveScreenshots"></div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">补齐跨域资源</span><span class="desc">写轮眼报告前抓取外部图片、样式和字体</span></div>
+        <div class="ctl"><input type="checkbox" data-key="inlineCrossOrigin"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>通用</h2>
+      <div class="row">
+        <div class="info"><span class="label">跟随标签页</span><span class="desc">打开后，切换标签、刷新、页面跳转都保持可用</span></div>
+        <div class="ctl"><input type="checkbox" data-key="followTabs"></div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">复制按钮带截图</span><span class="desc">主复制按钮同时截取选中元素</span></div>
+        <div class="ctl"><input type="checkbox" data-key="combined"></div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">写轮眼模式</span><span class="desc">复制完整的 DOM、CSS、字体与动画报告</span></div>
+        <div class="ctl"><input type="checkbox" data-key="sharingan"></div>
+      </div>
+      <div class="row">
+        <div class="info"><span class="label">界面语言</span></div>
+        <div class="ctl">
+          <select id="lang">
+            <option value="zh">中文</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+      </div>
+    </section>
+    <p class="saved" id="saved" aria-live="polite"></p>
+  </main>
+  <script src="defaults.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
