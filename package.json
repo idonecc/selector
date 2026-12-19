@@ -1,0 +1,9 @@
+{
+  "name": "selector",
+  "version": "0.4.1",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check": "npm run build"
+  }
+}
